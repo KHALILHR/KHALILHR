@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
+  <title id="title">Khalil Hnich</title>
+  <desc id="desc">Network security and Python development. Connected nodes span an aubergine mountain range at sunset.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".28">
+      <stop stop-color="#151122"/><stop offset=".52" stop-color="#321338"/><stop offset=".83" stop-color="#852146"/><stop offset="1" stop-color="#462047"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffab46"/><stop offset=".42" stop-color="#f75336" stop-opacity=".8"/><stop offset="1" stop-color="#da235b" stop-opacity="0"/></radialGradient>
+    <linearGradient id="disc" x2="0" y2="1"><stop stop-color="#fff1ad"/><stop offset="1" stop-color="#ff8459"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d4abdf" opacity=".16"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="278" rx="16"/></clipPath>
+    <g id="node"><circle r="9" fill="#ff9269" opacity=".18"/><circle r="4.2" fill="#ffb989"/><circle r="2" fill="white"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v278H0z"/>
+    <ellipse cx="932" cy="175" rx="367" ry="229" fill="url(#glow)"/>
+    <path fill="url(#dots)" d="M0 0h1200v278H0z"/>
+    <g stroke="#ffd5c0" stroke-opacity=".19" fill="none">
+      <circle cx="934" cy="156" r="91"/><circle cx="934" cy="156" r="120"/><circle cx="934" cy="156" r="150"/>
+    </g>
+    <circle fill="url(#disc)" cx="934" cy="156" r="62"/>
+    <path fill="#b22b55" d="M565 278l174-104 64 10 81-47 41 36 55-24 45 25 92-72 83 40v136z"/>
+    <path fill="#811c4f" d="M495 278l162-59 102-69 75 52 43-24 77 15 105-77 74 38 67-40v164z"/>
+    <path fill="#f45447" opacity=".54" d="M1059 116l-46 76-59 1zm-300 34 37 70 38-18z"/>
+    <path fill="#511741" d="M460 278l194-65 146 27 99-54 90 26 114-58 97 66v58z"/>
+    <path fill="#291333" d="M326 278l235-35 100-39 106 44 94-21 45 14 113-52 39 18 142-74v145z"/>
+    <path fill="#170f26" d="M0 258l311 20 167-15 124-15 146 25 80-15 109 17 160-69 103-22v94H0z"/>
+    <g stroke="#ffd1ac" stroke-width="1.5" stroke-linejoin="round" fill="none">
+      <path opacity=".78" d="M604 248l78-49 74 15 89-53 69 53 111-71 87 22 88-75"/>
+      <path opacity=".35" d="M682 199l50-76 24 91 52 46 37-99 180-18 41 98 46-76 88 20m-468-62 113 38 54-114m126 96 17-70 70 92"/>
+    </g>
+    <use xlink:href="#node" x="682" y="199"/><use xlink:href="#node" x="756" y="214"/><use xlink:href="#node" x="845" y="161"/><use xlink:href="#node" x="914" y="214"/><use xlink:href="#node" x="1025" y="143"/><use xlink:href="#node" x="1112" y="165"/>
+    <g fill="#ffdeb9"><circle cx="732" cy="123" r="2.5"/><circle cx="1042" cy="73" r="2.5"/><circle cx="899" cy="47" r="2.5"/><circle cx="808" cy="260" r="2.5"/><circle cx="1066" cy="241" r="2.5"/></g>
+    <g font-family="DejaVu Sans,Arial,sans-serif">
+      <text x="62" y="70" font-family="DejaVu Sans Mono,monospace" font-size="21" fill="#ffab7c">khalil@ubuntu<tspan fill="#dac6dc">:~$ whoami</tspan></text>
+      <text x="57" y="158" font-weight="700" font-size="78" letter-spacing="-3" fill="#fff9f6">Khalil Hnich</text>
+      <text x="62" y="212" font-size="26" fill="#f0d9ec">Network security<tspan fill="#ff935d">  /  </tspan>Python development</text>
+    </g>
+  </g>
+</svg>
